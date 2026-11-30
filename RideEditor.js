@@ -1,5 +1,5 @@
 // Setting Vars
-var MAX_RIDETYPES = 98;
+var MAX_RIDETYPES = 102;
 
 // Global Vars
 var rideID = -1;
@@ -262,13 +262,13 @@ function get_ridetype_name(ridetype) {
         case 100: return "Alpine Coaster"
             break;
         case 101: return "Classic Wooden Roller Coaster"
-			break;
-		case 102: return "Classic Stand-up Roller Coaster"
-			break;
-		case 103: return "LSM Launched Roller Coaster"
-			break;
-		case 104: return "Classic Wooden Twister Roller Coaster"
-			break;
+            break;
+        case 102: return "Classic Stand-up Roller Coaster"
+            break;
+        case 103: return "LSM Launched Roller Coaster"
+            break;
+        case 104: return "Classic Wooden Twister Roller Coaster"
+            break;
         default: return "???"
             break;
     }
@@ -673,7 +673,7 @@ function rides_window() {
 
     window = ui.openWindow({
         classification: 'Ride Editor',
-        title: "Ride Editor 2.4 (by Levis)",
+        title: "Ride Editor 2.5 (by Levis)",
         width: 300,
         height: 255,
         x: 20,
@@ -755,7 +755,7 @@ var main = function () {
 
 registerPlugin({
     name: 'Ride Editor',
-    version: '2.4',
+    version: '2.5',
     authors: ['AutoSysOps (Levis)'],
     type: 'remote',
     licence: 'MIT',

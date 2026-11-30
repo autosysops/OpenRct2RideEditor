@@ -14,6 +14,8 @@ If you still have a RideHeight.js file in your plugin folder remove this one.
 
 # Changelog
 
+2.5 - Extended hardcoded ride type list to include the latest ride types.
+
 2.4 - Added newly added rides
 
 2.3 - Changed the ride dropdown into a seperate window with the option to sort by id and name and added buttons to easily go to the next and previous ride.
